@@ -12,7 +12,7 @@ Managing your papers
           src/
             allmycode/
 
-* See [/docs/example16](./docs/example16) for an example folder structure and latex template
+* See [/docs/example16](https://github.com/researchsetup/researchsetup.github.io/tree/master/docs) for an example folder structure and latex template
 * David Blei's lab manages their publications in a single repository: https://github.com/blei-lab/publications
 
 
