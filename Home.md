@@ -1,0 +1,21 @@
+Research is a super super fun process.  However there's a lot of uncertainty and not a lot of _how to I "do" research_ guides, so the process can be frustrating.
+Below are a set of notes for some aspects of the process.
+
+
+* [[Picking problems|pickingproblems]]
+* [[The research process | research process]]
+* [[Papers and reviews | papers]]
+* [[Code, experiments, and deployment| code]]
+* [[Communication | communication]]
+* [[Applying (to grad school and faculty jobs) | applying]]
+
+### Additional Links
+
+Other ways to approach research
+
+* [Michael Bernstein's page](http://hci.stanford.edu/msb/gettingstarted/)
+
+Resources to run a lab
+
+* http://labcarpentry.org/
+* https://dynamicecology.wordpress.com/2013/07/11/in-praise-of-shopkeeper-science/
