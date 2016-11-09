@@ -1,7 +1,7 @@
 Research is a super super fun process.  However there's a lot of uncertainty and not a lot of _how to I "do" research_ guides, so the process can be frustrating.
 Below are a set of notes for some aspects of the process.
 
-
+* [[Setup|setup]]
 * [[Picking problems|pickingproblems]]
 * [[The research process | research process]]
 * [[Papers and reviews | papers]]
