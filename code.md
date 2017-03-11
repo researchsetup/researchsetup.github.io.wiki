@@ -30,6 +30,19 @@ Some rules of thumb:
 
 If you want to go whole hog, try [ReproZip](https://vida-nyu.github.io/reprozip/)
 
+### Why Me?
+
+Think that you're better than SQL?  That you're a scripting expert that can quickly whip up analysis code?  Some quotes from real grad students that have learned the hard way:
+
+Student 1:
+
+```
+[7:19 PM]  
+the worst thing is everytime i write analysis code, its useless the next day
+i think Sanjay said that’s what n00b data scientists do
+writing throw-away code
+that i cant even parse the day after....
+```
 
 ## Plotting experiments
 
