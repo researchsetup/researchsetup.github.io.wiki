@@ -38,3 +38,9 @@ When asking questions about code, hit the following points:
 Other resources
 
 * http://stackoverflow.com/help/how-to-ask
+
+## Research Is Hard
+
+Links about getting through self doubt and other issues in grad school/research
+
+* [How to survive Grad School as a Woman](http://blogs.ams.org/mathgradblog/2017/06/30/survive-grad-school-woman-stem/)
