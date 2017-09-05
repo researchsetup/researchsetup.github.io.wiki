@@ -14,6 +14,7 @@ Below are a set of notes for some aspects of the process.
 Other ways to approach research
 
 * [Michael Bernstein's page](http://hci.stanford.edu/msb/gettingstarted/)
+* [How to succeed in Grad School - Kristopher Micinski](http://kmicinski.com/talks/2017/09/01/how-to-succeed-in-grad-school/)
 
 Resources to run a lab
 
