@@ -15,6 +15,7 @@ Other ways to approach research
 
 * [Michael Bernstein's page](http://hci.stanford.edu/msb/gettingstarted/)
 * [How to succeed in Grad School - Kristopher Micinski](http://kmicinski.com/talks/2017/09/01/how-to-succeed-in-grad-school/)
+* [Perspectives on Undergrad Research - Larry Xu](https://www.larryxu.com/blog/pursuing-undergraduate-research/)
 
 Resources to run a lab
 
