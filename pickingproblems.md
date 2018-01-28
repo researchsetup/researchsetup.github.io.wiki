@@ -1,5 +1,19 @@
 # Questions to Answer When Picking Problems
 
+[George Heilmeier](https://en.m.wikipedia.org/wiki/George_H._Heilmeier) was a pioneer in developing LCD technology, and was Director of DARPA.  As part of his position, he crafted a set of questions known as the ["Heilmeier Catechism"](https://www.darpa.mil/work-with-us/heilmeier-catechism) to help Agency officials think through and evaluate proposed research programs.
+
+* What are you trying to do? Articulate your objectives using absolutely no jargon.
+* How is it done today, and what are the limits of current practice?
+* What is new in your approach and why do you think it will be successful?
+* Who cares? If you are successful, what difference will it make?
+* What are the risks?
+* How much will it cost?
+* How long will it take?
+* What are the mid-term and final “exams” to check for success?
+
+
+## An example
+
 All of the following questions eventually need to be answered in a publication, and ideally before fully jumping into a project.
 Often you want to run small experiments in order to answer these questions.
 
