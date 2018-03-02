@@ -11,6 +11,7 @@ Links to advice about applying to graduate school:
 * [Jean Yang](http://jxyzabc.blogspot.com/2012/10/faq-applying-to-graduate-school-for.html)
 * [Philip Guo](http://www.pgbovine.net/grad-school-app-tips.htm)
 * [Eugene Wu](http://eugenewu.net/applying.html)
+* [Vija Chidambaram](https://medium.com/@vijayc/how-to-pick-a-grad-school-for-a-phd-in-computer-science-a5ce7dceb246)
 
 
 ## Faculty Jobs/Research Positions
