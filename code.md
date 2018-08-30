@@ -4,7 +4,7 @@ This document describes coding in terms of setting up and running experiments, t
 
 ## Running Experiments
 
-        tldr; put all the raw data into a database
+     tldr; put all the raw data into something like a database
 
 You want your experiments to be reproducible because they will fail the first (and second, third) times, so you will want an easy way to examine and debug them.  The following are some basic instructions.
 
@@ -92,7 +92,7 @@ Following the principles above, we first restructure the data file.  It's more v
     1,tableau,50,noprune,10,19986,9136,24352
     1,tableau,50,noprune,2,1251,544,1318
 
-Now we know exactly what experiment it is, all of the parameters, can run queries over it, and can now plot it.  I prefer using Python and `pygg`:
+Now we know exactly what experiment it is, all of the parameters, can run queries over it, and can now plot it.  I prefer using Python and [pygg](https://github.com/sirrice/pygg):
 
     import pandas
     from pygg import *
@@ -110,7 +110,7 @@ Now we know exactly what experiment it is, all of the parameters, can run querie
     p += facet_wrap("~key", scales=esc("free_y"))
     ggsave("pruning.png", p, width=8, height=3)
 
-`fold()` is a function that does the following, which is why we mapped `y` to `val`, and we are able to facet on the metrics (`key`):
+`fold()` is a function in a [set of utility functions that I use for myself](https://github.com/sirrice/wuutils), that does the following.  This is why we mapped `y` to `val`, and we are able to facet on the metrics (`key`):
 
     # let the data be:    # you run:                # it outputs:
     i,a,b                 fold(data, ['a', b'])     i,key,val
