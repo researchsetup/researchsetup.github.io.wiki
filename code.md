@@ -62,6 +62,69 @@ Tools
 * If you use python for everything like I do, try the [pygg](https://github.com/sirrice/pygg) library.  It gives you ggplot2 syntax in python.  It can't handle multiple layers, which you probably shouldn't be doing anyways.
 
 
+## Example
+
+My student ran experiments and created two files containing the results:
+
+        ============ File 1 ===========                        ============ File 2 ===========
+
+    # tableau dataset, 50 queries, using prune middle    # tableau dataset, 50 queries, not using middle prune
+    window_size edges_num mining_time                    window_size edges_num mining_time mapping_time
+    30 36384 15818ms 32149ms                             30 53053 27660ms 57623ms
+    10 13797 5138ms 12889ms                              10 19986 9136ms  24352ms
+    2 883 419ms 867ms                                    2 1251 544ms     1318ms
+
+There are several issues that make it very hard to write plotting and analysis scripts that are maintainable:
+
+* it's the same experiment, but saved in two separate files, that he now needs to manage manually
+* some experiment parameters, such as the dataset, number of queries, and pruning strategy are encoded as comments
+* the timing values are suffixed with "ms", so they can't directly be interpreted as numbers
+* file 1 is missing the "mapping_time" attribute
+* the file is an arbitrary (space separated values) format
+
+Following the principles above, we first restructure the data file.  It's more verbose, but you're generating the data automatically anyways.
+
+    exp,dataset,nqueries,prune,window_size,edges_num,mining_time,mapping_time
+    1,tableau,50,prune,30,36384,15818,32149
+    1,tableau,50,prune,10,13797,5138,12889
+    1,tableau,50,prune,2,883,419,867
+    1,tableau,50,noprune,30,53053,27660,57623
+    1,tableau,50,noprune,10,19986,9136,24352
+    1,tableau,50,noprune,2,1251,544,1318
+
+Now we know exactly what experiment it is, all of the parameters, can run queries over it, and can now plot it.  I prefer using Python and `pygg`:
+
+    import pandas
+    from pygg import *
+    from wuutils import *
+
+    # read csv and return a list of dictionaries.  One dict for each row
+    data = pandas.read_csv("data.csv").T.to_dict().values()
+
+    # fold the y metrics
+    data = fold(data, ["edges_num", "mining_time", "mapping_time"])
+
+    # plot it
+    p = ggplot(data, aes(x="window_size", y="val", color="prune"))
+    p += geom_line() + geom_point()
+    p += facet_wrap("~key", scales=esc("free_y"))
+    ggsave("pruning.png", p, width=8, height=3)
+
+`fold()` is a function that does the following, which is why we mapped `y` to `val`, and we are able to facet on the metrics (`key`):
+
+    # let the data be:    # you run:                # it outputs:
+    i,a,b                 fold(data, ['a', b'])     i,key,val
+    1,2,3                                           1,a,2
+    2,4,5                                           1,b,3
+                                                    2,a,4
+                                                    2,b,5
+
+The final result is below, which you can then tweak to look nice:
+![pruning.png](https://github.com/researchsetup/researchsetup.github.io/raw/master/files/images/exampleplot.png "pruning.png")
+
+
+
+
 ## Presenting Experiments
 
 There are simple steps to better understand what's going on.  These are also the steps for presenting an experiment.  Do the following
