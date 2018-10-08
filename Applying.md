@@ -16,4 +16,4 @@ Links to advice about applying to graduate school:
 
 ## Faculty Jobs/Research Positions
 
-TBD
+* https://huyenchip.com/2018/10/08/career-advice-recent-cs-graduates.html
