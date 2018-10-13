@@ -92,7 +92,11 @@ Following the principles above, we first restructure the data file.  It's more v
     1,tableau,50,noprune,10,19986,9136,24352
     1,tableau,50,noprune,2,1251,544,1318
 
-Now we know exactly what experiment it is, all of the parameters, can run queries over it, and can now plot it.  I prefer using Python and [pygg](https://github.com/sirrice/pygg):
+Now we know exactly what experiment it is, all of the parameters, can run queries over it, and can now plot it.  I prefer using Python and [pygg](https://github.com/sirrice/pygg). You can pip install them using
+
+    pip install pygg wuutils
+
+Take a look at the documentation of [pygg](https://github.com/sirrice/pygg)and [wuutils](https://github.com/sirrice/wuutils) for installation instructions. Pygg assumes you have also installed R and ggplot. After that, you can run:
 
     import pandas
     from pygg import *
@@ -222,4 +226,3 @@ PostgreSQL code for defining `95%` confidence intervals
         SELECT ci(measure)[0] AS lower_bound,
               ci(measure)[1] AS upper_bound
         FROM dataset
-
