@@ -96,7 +96,7 @@ Now we know exactly what experiment it is, all of the parameters, can run querie
 
     pip install pygg wuutils
 
-Take a look at the documentation of [pygg](https://github.com/sirrice/pygg)and [wuutils](https://github.com/sirrice/wuutils) for installation instructions. Pygg assumes you have also installed R and ggplot. After that, you can run:
+Take a look at the documentation of [pygg](https://github.com/sirrice/pygg)  and [wuutils](https://github.com/sirrice/wuutils) for installation instructions. Pygg assumes you have also installed R and ggplot. After that, you can run:
 
     import pandas
     from pygg import *
