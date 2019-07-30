@@ -19,6 +19,7 @@ Other ways to approach research
 
 Resources to run a lab
 
+* https://hackingmaterials.lbl.gov/handbook.pdf
 * http://labcarpentry.org/
 * [In (tentative) praise of shopkeeper science](https://dynamicecology.wordpress.com/2013/07/11/in-praise-of-shopkeeper-science/)
 * Jean Yang has [collected useful links](https://github.com/jeanqasaur/research-group-resources)
