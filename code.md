@@ -158,7 +158,7 @@ You'll likely setup many application/server deployments as part of research.  Au
 * google for "passwordless ssh"
 * http://www.linuxproblem.org/art_9.html
 
-**Fabric**: is great for orchestrating and collecting experiments in parallell across many machines.
+**Fabric** is great for orchestrating and collecting experiments in parallell across many machines.
 
 * create a `fabfile.py` in your project directory
 
