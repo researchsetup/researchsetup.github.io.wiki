@@ -153,12 +153,12 @@ There are simple steps to better understand what's going on.  These are also the
 
 You'll likely setup many application/server deployments as part of research.  Automate your deployment
 
-SSH
+**SSH**
 
 * google for "passwordless ssh"
 * http://www.linuxproblem.org/art_9.html
 
-Fabric
+**Fabric**: is great for orchestrating and collecting experiments in parallell across many machines.
 
 * create a `fabfile.py` in your project directory
 
@@ -178,8 +178,8 @@ Fabric
 
 * documentation
   * http://www.fabfile.org/
-  * http://docs.fabfile.org/en/1.11/tutorial.html
-  * http://docs.fabfile.org/en/1.11/usage/execution.html#execution-strategy
+  * http://docs.fabfile.org/en/1.12.1/tutorial.html
+  * http://docs.fabfile.org/en/1.12.1/usage/execution.html#execution-strategy
 
 
 ## Releasing Code
