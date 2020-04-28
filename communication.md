@@ -10,6 +10,9 @@ It is important to create and maintain a website of your project -- this is the 
 * Copy over and edit the [example website scaffolding](https://github.com/researchsetup/researchsetup.github.io/tree/master/src/website_scaffold) where all you need to do is edit markdown documents and run a build script to create your site pages
 * See [github's pages instructions](https://pages.github.com/) for more details
 
+## Writing
+
+* [Eugene's notes on writing](http://eugenewu.net/writing.html)
 
 ## Talks
 
