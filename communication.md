@@ -17,6 +17,7 @@ It is important to create and maintain a website of your project -- this is the 
 ## Talks
 
 * [Guidelines I follow when giving talks](https://www.amelia.mn/blog/misc/2020/04/16/presentations.html) by Amelia McNamara
+* [Iteratively remove clutter from a slide](http://stephanieevergreen.com/atomic-slide-development/)
 
 ## Marketing
 
