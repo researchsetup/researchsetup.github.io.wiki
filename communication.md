@@ -16,7 +16,7 @@ It is important to create and maintain a website of your project -- this is the 
 
 ## Talks
 
-TBD
+* [Guidelines I follow when giving talks](https://www.amelia.mn/blog/misc/2020/04/16/presentations.html) by Amelia McNamara
 
 ## Marketing
 
