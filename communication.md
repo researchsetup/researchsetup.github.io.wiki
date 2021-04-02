@@ -12,6 +12,8 @@ It is important to create and maintain a website of your project -- this is the 
 
 ## Writing
 
+* [Renee Miller's tips](https://www.cs.toronto.edu/~miller/resources.html)
+* [Jennifer Widom's tips](https://cs.stanford.edu/people/widom/paper-writing.html)
 * [Eugene's notes on writing](http://eugenewu.net/writing.html)
 
 ## Talks
