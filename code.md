@@ -99,13 +99,22 @@ Now we know exactly what experiment it is, all of the parameters, can run querie
 Take a look at the documentation of [pygg](https://github.com/sirrice/pygg)  and [wuutils](https://github.com/sirrice/wuutils) for installation instructions. Pygg assumes you have also installed R and ggplot. After that, you can run:
 
     import pandas
+    import sqlite3
     from pygg import *
     from wuutils import *
 
     # read csv and return a list of dictionaries.  One dict for each row
     data = pandas.read_csv("data.csv").T.to_dict().values()
 
-    # fold the y metrics
+    ## Alternatively, if you stored data in a sqlite file:
+    # con = sqlite3.connect("res.db")
+    # data = pandas.read_sql("SQL-BASED ANALYSIS QUERY", con)
+    ## turn pandas data frame into list of dictionaries
+    # data = list(data.T.to_dict().values())
+
+    # from wuutils, fold the y metrics:
+    # The metric names will become values in the attribute "key", 
+    # and their values are in attribute val
     data = fold(data, ["edges_num", "mining_time", "mapping_time"])
 
     # plot it
