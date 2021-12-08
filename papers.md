@@ -27,7 +27,7 @@ This is akin to Robert Caro's famous note on his desk: ["Is there desperation on
 
 * [A sarcastic guide](http://errantscience.com/blog/2016/10/19/how-to-reply-to-reviewers-a-terrible-guide-that-no-one-should-follow/)
 
-### Collaborative Writing
+## Collaborative Writing
 
 I find the following writing process useful when working writing with others.  This also assumes that the paper is not written last minute :)
 
