@@ -8,6 +8,11 @@ It also helps to see how other papers evolve.  I've built a tool called `latexsn
 
 * [See how my VLDB 2014 paper evolved.](http://eugenewu.net/latexsnapshots/html/)
 
+### Why Syntax Matters
+
+How you organize the content of your arguments on the page is akin to organizing the layout of a graphic design, or the design of a visualization.   There are systematic principles derived from perception and cognition:
+
+* [How to Syntactically Structure Your Writing](http://eugenewu.net/writing/encdec.html)
 
 ### Things to Constantly Think About
 
