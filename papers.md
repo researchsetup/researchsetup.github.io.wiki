@@ -8,7 +8,17 @@ It also helps to see how other papers evolve.  I've built a tool called `latexsn
 
 * [See how my VLDB 2014 paper evolved.](http://eugenewu.net/latexsnapshots/html/)
 
-Responding to reviewer comments
+
+### Things to Constantly Think About
+
+For every section, subsection, and paragraph that you write, you should constantly ask:
+
+* “does the reader understand why this is important to know this?” and 
+* “does the reader know enough to appreciate this?” 
+
+This is akin to Robert Caro's famous note on his desk: ["Is there desperation on this page?"](https://twitter.com/AMLwhere/status/1452325442099322901)
+
+## Responding to reviewer comments
 
 * [A sarcastic guide](http://errantscience.com/blog/2016/10/19/how-to-reply-to-reviewers-a-terrible-guide-that-no-one-should-follow/)
 
