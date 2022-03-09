@@ -12,6 +12,7 @@ It is important to create and maintain a website of your project -- this is the 
 
 ## Writing
 
+* [Cormac McCarthy's notes on scientific writing](https://www.nature.com/articles/d41586-019-02918-5)
 * [Renee Miller's tips](https://www.cs.toronto.edu/~miller/resources.html)
 * [Jennifer Widom's tips](https://cs.stanford.edu/people/widom/paper-writing.html)
 * [Eugene's notes on writing](http://eugenewu.net/writing.html)
