@@ -47,7 +47,7 @@ that i cant even parse the day after....
 
 ## Analyzing Experiments
 
-Again, I suggest using a database and writing analyses as queries.   Here's a simple starter script based on analyzing some tpch benchmark results:
+Again, I suggest using a database like [duckdb](https://duckdb.org) and writing analyses as queries.   Here's a simple starter script based on analyzing some tpch benchmark results:
 
 ```python
 import duckdb
