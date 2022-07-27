@@ -44,6 +44,45 @@ writing throw-away code
 that i cant even parse the day after....
 ```
 
+
+## Analyzing Experiments
+
+Again, I suggest using a database and writing analyses as queries.   Here's a simple starter script based on analyzing some tpch benchmark results:
+
+```python
+import duckdb
+
+setupqs = [
+  # LOAD YOUR EXPERIMENT RESULTS
+  "create table data as select * from read_csv_auto('./tpch_benchmark_notes_feb18_sf1.csv');",
+
+  # Setup tables
+  "create table b as select * from data where lineage_type = 'Baseline';",
+  "create table s as select * from data where lineage_type = 'SD_Capture';",
+]
+
+db = duckdb.connect(":memory:")
+for q in setupqs:
+  db.execute(q)
+
+
+#
+# Run analyses
+#
+q1 = """SELECT s.query, (s.runtime-b.runtime)/b.runtime as overhead, s.runtime as s, b.runtime as b 
+from s join b on s.query = b.query where s.query in (1,3,10, 12);"""
+df = db.execute(q).df()
+print(q1)
+print(df())
+
+# ploting scripts.  example uses pygg
+from pygg import *
+p = ggplot(df, aes(x="query", y="overhead")
+ggsave("plot.png", p, width=6, height=4, scale=0.9, device="cairo_pdf")
+
+```
+
+
 ## Plotting experiments
 
 Simple advice
