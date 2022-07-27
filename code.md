@@ -44,6 +44,40 @@ writing throw-away code
 that i cant even parse the day after....
 ```
 
+### A Concrete Example
+
+My student ran experiments and created two files containing the results:
+
+        ============ File 1 ===========                        ============ File 2 ===========
+
+    # tableau dataset, 50 queries, using prune middle    # tableau dataset, 50 queries, not using middle prune
+    window_size edges_num mining_time                    window_size edges_num mining_time mapping_time
+    30 36384 15818ms 32149ms                             30 53053 27660ms 57623ms
+    10 13797 5138ms 12889ms                              10 19986 9136ms  24352ms
+    2 883 419ms 867ms                                    2 1251 544ms     1318ms
+
+There are several issues that make it very hard to write plotting and analysis scripts that are maintainable:
+
+* it's the same experiment, but saved in two separate files, that he now needs to manage manually
+* some experiment parameters, such as the dataset, number of queries, and pruning strategy are encoded as comments
+* the timing values are suffixed with "ms", so they can't directly be interpreted as numbers
+* file 1 is missing the "mapping_time" attribute
+* the file is an arbitrary (space separated values) format
+
+Following the principles above, we first restructure the data file.  It's more verbose, but you're generating the data automatically anyways.
+
+    exp,dataset,nqueries,prune,window_size,edges_num,mining_time,mapping_time
+    1,tableau,50,prune,30,36384,15818,32149
+    1,tableau,50,prune,10,13797,5138,12889
+    1,tableau,50,prune,2,883,419,867
+    1,tableau,50,noprune,30,53053,27660,57623
+    1,tableau,50,noprune,10,19986,9136,24352
+    1,tableau,50,noprune,2,1251,544,1318
+
+Now we know exactly what experiment it is, all of the parameters, can run queries over it, and can now plot it. 
+
+
+
 
 ## Analyzing Experiments
 
@@ -98,30 +132,14 @@ Flow chart for picking plots
 Tools
 
 * For the vast majority of plots, `ggplot2` in `R` is the way to go.  [Find a tutorial](https://www.google.com/?q=ggplot2%20tutorial) and follow it.
-* If you use python for everything like I do, try the [pygg](https://github.com/sirrice/pygg) library.  It gives you ggplot2 syntax in python.  It can't handle multiple layers, which you probably shouldn't be doing anyways.
+* If you use python for everything like I do, try the [pygg](https://github.com/sirrice/pygg) library.  It gives you ggplot2 syntax in python.  It can't handle multiple layers, which you probably shouldn't be doing anyways.   I use it in combination with some helper fuctions defined in `wuutils`.   You can pip install them using
+
+    pip install pygg wuutils
 
 
-## Example
+### An Example
 
-My student ran experiments and created two files containing the results:
-
-        ============ File 1 ===========                        ============ File 2 ===========
-
-    # tableau dataset, 50 queries, using prune middle    # tableau dataset, 50 queries, not using middle prune
-    window_size edges_num mining_time                    window_size edges_num mining_time mapping_time
-    30 36384 15818ms 32149ms                             30 53053 27660ms 57623ms
-    10 13797 5138ms 12889ms                              10 19986 9136ms  24352ms
-    2 883 419ms 867ms                                    2 1251 544ms     1318ms
-
-There are several issues that make it very hard to write plotting and analysis scripts that are maintainable:
-
-* it's the same experiment, but saved in two separate files, that he now needs to manage manually
-* some experiment parameters, such as the dataset, number of queries, and pruning strategy are encoded as comments
-* the timing values are suffixed with "ms", so they can't directly be interpreted as numbers
-* file 1 is missing the "mapping_time" attribute
-* the file is an arbitrary (space separated values) format
-
-Following the principles above, we first restructure the data file.  It's more verbose, but you're generating the data automatically anyways.
+Let's assume we are using the cleaned experiment data from the example above:
 
     exp,dataset,nqueries,prune,window_size,edges_num,mining_time,mapping_time
     1,tableau,50,prune,30,36384,15818,32149
@@ -131,25 +149,21 @@ Following the principles above, we first restructure the data file.  It's more v
     1,tableau,50,noprune,10,19986,9136,24352
     1,tableau,50,noprune,2,1251,544,1318
 
-Now we know exactly what experiment it is, all of the parameters, can run queries over it, and can now plot it.  I prefer using Python and [pygg](https://github.com/sirrice/pygg). You can pip install them using
-
-    pip install pygg wuutils
-
 Take a look at the documentation of [pygg](https://github.com/sirrice/pygg)  and [wuutils](https://github.com/sirrice/wuutils) for installation instructions. Pygg assumes you have also installed R and ggplot. After that, you can run:
 
     import pandas
-    import sqlite3
+    import duckdb
     from pygg import *
     from wuutils import *
 
     # read csv and return a list of dictionaries.  One dict for each row
-    data = pandas.read_csv("data.csv").T.to_dict().values()
+    data = pandas.read_csv("data.csv").to_dict("records")
 
-    ## Alternatively, if you stored data in a sqlite file:
-    # con = sqlite3.connect("res.db")
-    # data = pandas.read_sql("SQL-BASED ANALYSIS QUERY", con)
+    ## Alternatively, if you stored data in a duckdb file:
+    # con = duckdb.connect("res.db")
+    # data = con.execute("SQL-BASED ANALYSIS QUERY").df()
     ## turn pandas data frame into list of dictionaries
-    # data = list(data.T.to_dict().values())
+    # data = df().to_dict("records")
 
     # from wuutils, fold the y metrics:
     # The metric names will become values in the attribute "key", 
@@ -162,7 +176,7 @@ Take a look at the documentation of [pygg](https://github.com/sirrice/pygg)  and
     p += facet_wrap("~key", scales=esc("free_y"))
     ggsave("pruning.png", p, width=8, height=3)
 
-`fold()` is a function in a [set of utility functions that I use for myself](https://github.com/sirrice/wuutils), that does the following.  This is why we mapped `y` to `val`, and we are able to facet on the metrics (`key`):
+`fold()` is a function in the [wuutils set of utility functions that I use for myself](https://github.com/sirrice/wuutils), that does the following.  This is why we mapped `y` to `val`, and we are able to facet on the metrics (`key`):
 
     # let the data be:    # you run:                # it outputs:
     i,a,b                 fold(data, ['a', b'])     i,key,val
