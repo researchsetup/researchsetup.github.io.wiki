@@ -8,7 +8,6 @@ Below are a set of notes for some aspects of the process.
 * [[Code, experiments, and deployment| code]]
 * [[Communication | communication]]
 * [[Applying (to grad school and faculty jobs) | applying]]
-* [[Grant Writing | grants]]
 
 ### Additional Links
 
