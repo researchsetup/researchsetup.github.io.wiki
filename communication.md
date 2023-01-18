@@ -17,6 +17,20 @@ It is important to create and maintain a website of your project -- this is the 
 * [Jennifer Widom's tips](https://cs.stanford.edu/people/widom/paper-writing.html)
 * [Eugene's notes on writing](http://eugenewu.net/writing.html)
 
+### Writing Grants
+
+
+From Parker Derrington
+
+* [Misshapen grants](https://parkerderrington.com/zombie-text-grant-application/)
+* [Reshape your grant](https://parkerderrington.com/reshape-your-draft-grant-application/)
+* [Does the grant stand on its own?](https://parkerderrington.com/research-grant-application-background/)
+* [The perfect intro](https://parkerderrington.com/grant-writing-introduction/)
+* [PIPPIN sentences](https://parkerderrington.com/key-sentences-are-a-pippin-for-communicators/)
+* [Target readers](https://parkerderrington.com/target_reader/)
+* [Use the same words](https://parkerderrington.com/say-it-again-sam/)
+
+
 ## Talks
 
 * [Guidelines I follow when giving talks](https://www.amelia.mn/blog/misc/2020/04/16/presentations.html) by Amelia McNamara
