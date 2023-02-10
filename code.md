@@ -1,6 +1,15 @@
 This document describes coding in terms of setting up and running experiments, tools to help with statistical analyses and plotting, and simplifying code deployments.
 
 
+## Designing Experiments
+
+There are several purposes for running systems experiments.  These can include:
+
+1. to show a metric is possible (e.g., it is possible for technique A to run >1M operations per second)
+2. to validate a hypothesis (e.g., using X instead of Y has an effect and the effect size matters)
+3. to understand the relationship of a technique in relation to prior work
+4. to understand the design trade-offs that affect a system's performance (however it is measured)
+
 
 ## Running Experiments
 
