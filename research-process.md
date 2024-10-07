@@ -1,5 +1,11 @@
 This page describes some useful tips about the research process.
 
+Tips
+
+* [It takes two to think](https://www.nature.com/articles/s41587-023-02074-2)
+* [The importance of stupidity in scientific research](https://journals.biologists.com/jcs/article/121/11/1771/30038/The-importance-of-stupidity-in-scientific-research)
+
+
 ## Working with others
 
 ### Working with advisors
