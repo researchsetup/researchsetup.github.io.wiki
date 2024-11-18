@@ -12,6 +12,7 @@ It is important to create and maintain a website of your project -- this is the 
 
 ## Writing
 
+* [UChicago's Lecture on The Craft of Writing Effectively](https://www.youtube.com/watch?v=vtIzMaLkCaM).  tldr: the goal of writing is not to share your ideas, but to change the reader's ideas.
 * [Cormac McCarthy's notes on scientific writing](https://www.nature.com/articles/d41586-019-02918-5)
 * [Renee Miller's tips](https://www.cs.toronto.edu/~miller/resources.html)
 * [Jennifer Widom's tips](https://cs.stanford.edu/people/widom/paper-writing.html)
