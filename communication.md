@@ -1,5 +1,6 @@
 The ability to communicate why you are doing what you are doing cannot be undervalued.  Remember -- the point of writing a paper is do to this, however there are other methods such as talks, blog posts, tutorials, and other means!
 
+A great initial resource is [Patrick Winston's Make It Clear book](https://direct.mit.edu/books/book/4874/Make-It-ClearSpeak-and-Write-to-Persuade-and). 
 
 ## Websites
 
