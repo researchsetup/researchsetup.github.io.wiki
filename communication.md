@@ -16,6 +16,7 @@ It is important to create and maintain a website of your project -- this is the 
 * [Cormac McCarthy's notes on scientific writing](https://www.nature.com/articles/d41586-019-02918-5)
 * [Renee Miller's tips](https://www.cs.toronto.edu/~miller/resources.html)
 * [Jennifer Widom's tips](https://cs.stanford.edu/people/widom/paper-writing.html)
+* [Dave Patterson's Tips](https://people.eecs.berkeley.edu/~pattrsn/talks/writingtips.html)
 * [Eugene's notes on writing](http://eugenewu.net/writing.html)
 
 ### Writing Grants
@@ -35,6 +36,7 @@ From Parker Derrington
 ## Talks
 
 * [Guidelines I follow when giving talks](https://www.amelia.mn/blog/misc/2020/04/16/presentations.html) by Amelia McNamara
+* [Patterson's How to Give a Bad Talk](https://people.eecs.berkeley.edu/~pattrsn/talks/BadTalk.pdf)
 * [Iteratively remove clutter from a slide](http://stephanieevergreen.com/atomic-slide-development/)
 
 ## Marketing
