@@ -50,3 +50,5 @@ Other resources
 Links about getting through self doubt and other issues in grad school/research
 
 * [How to survive Grad School as a Woman](http://blogs.ams.org/mathgradblog/2017/06/30/survive-grad-school-woman-stem/)
+* [N=1 guide to the phd](https://marcua.net/writing/gradschool-guide/)
+* [N=2 guide to the phd](https://cs.stanford.edu/~keithw/interview-2015-guo-wu-winstein.html)
