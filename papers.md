@@ -25,6 +25,7 @@ This is akin to Robert Caro's famous note on his desk: ["Is there desperation on
 
 ## Responding to reviewer comments
 
+* [From the VIS community](https://docs.google.com/document/d/1jHiWJdkjm6Go683GIxi0tz8l-17rQQpadn9qb7zZDh4/edit?tab=t.0)
 * [A sarcastic guide](http://errantscience.com/blog/2016/10/19/how-to-reply-to-reviewers-a-terrible-guide-that-no-one-should-follow/)
 
 ## Collaborative Writing
