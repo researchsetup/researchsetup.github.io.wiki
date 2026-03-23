@@ -13,6 +13,7 @@ Below are a set of notes for some aspects of the process.
 
 Other ways to approach research
 
+* [An Unsolicited Guide to Being A Researcher - Eugene Vinitsky](https://emerge-lab.github.io/papers/an-unsolicited-guide-to-good-research.pdf)  
 * [CS PhD --help the greatest hits](https://phdadvice.carrd.co/)
 * [N=2 Interview about PhDs in CS](https://cs.stanford.edu/~keithw/interview-2015-guo-wu-winstein.html)
 * [Michael Bernstein's page](http://hci.stanford.edu/msb/gettingstarted/)
